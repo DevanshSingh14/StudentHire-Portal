@@ -1,0 +1,78 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#0f172a,#1e3a8a);
+    color:white;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:40px;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter: blur(8px);
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+header p{
+    width:60%;
+    margin:auto;
+    opacity:0.9;
+}
+
+/* Layout */
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+}
+
+/* Cards */
+.card{
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+/* Buttons */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.searchBtn{
+    background:#f59e0b;
+}
+
+/* Result Cards */
+#results .card{
+    background:#f1f5f9;
+}

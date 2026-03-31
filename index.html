@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>StudentHub Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 StudentHub Portal</h1>
+    <p>
+        A smart college portfolio platform where students can showcase their 
+        skills, internships and certifications. Recruiters can easily search 
+        and discover talented students based on their skills.
+    </p>
+</header>
+
+<div class="container">
+
+    <!-- ADD STUDENT -->
+    <div class="card">
+        <h2>Add Student Portfolio</h2>
+
+        <form id="studentForm">
+            <input id="name" placeholder="Student Name" required>
+            <input id="branch" placeholder="Branch" required>
+            <input id="skills" placeholder="Skills (HTML, React, Java)" required>
+            <input id="internship" placeholder="Internship Experience">
+            <input id="certificate" placeholder="Certificates">
+
+            <button type="submit">Add Student</button>
+        </form>
+    </div>
+
+    <!-- SEARCH -->
+    <div class="card">
+        <h2>Search Student</h2>
+        <input id="searchInput" placeholder="Search by name or skill">
+        <button class="searchBtn" onclick="searchStudent()">Search</button>
+
+        <div id="results"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
